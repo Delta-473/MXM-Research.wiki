@@ -41,19 +41,62 @@ Server:
 ### Client
 | Name | Opcode | Info |
 | ---- | ------ | ---- |
-|  |  |  |
+| CN_COMMUNITY_CHAT |  |  |
+| CQ_CHANNEL_CHAT |  |  |
+| CQ_CHAT_CHANNEL_INVITE |  |  |
+| CQ_WHISPER_SEND |  |  |
 ### Server
 | Name | Opcode | Info |
 | ---- | ------ | ---- |
-|  |  |  |
+| SN_COMMUNITY_CHAT |  |  |
+| SN_TGCHAT_SERVER_INFO |  |  |
+| SN_CHAT_CHANNEL_INVITE |  |  |
+| SA_CHAT_CHANNEL_INVITE |  |  |
+| SA_WHISPER_SEND |  |  |
+| SN_WHISPER_RECEIVED |  |  |
+| SA_CHANNEL_CHAT |  |  |
+| SN_CHAT_CHANNEL_JOIN |  |  |
+| SN_CHAT_CHANNEL_LEAVE |  |  |
+| SN_CHAT_CHANNEL_MESSAGE |  |  |
+| SN_CHAT_CHANNEL_USER_JOIN |  |  |
+| SN_CHAT_CHANNEL_USER_LEAVE |  |  |
 ## Party
 ### Client
 | Name | Opcode | Info |
 | ---- | ------ | ---- |
-|  |  |  |
+| CQ_PARTY_CREATE |  |  |
+| CQ_PARTY_MODIFY |  |  |
+| CQ_PARTY_SWAP_TEAM |  |  |
+| CQ_PARTY_INVITE |  |  |
+| CQ_PARTY_INVITE_RECOMMEND |  |  |
+| CQ_PARTY_INVITE_RECOMMEND_RESPONSE |  |  |
+| CN_PARTY_INVITE_RESPONSE |  |  |
+| CQ_PARTY_JOIN |  |  |
 ### Server
 | Name | Opcode | Info |
 | ---- | ------ | ---- |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
 |  |  |  |
 ## Friends
 ### Client
