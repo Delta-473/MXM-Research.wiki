@@ -152,12 +152,14 @@ Server:
 ### Server
 | Name | Opcode | Info |
 | ---- | ------ | ---- |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+| SN_MAIL_UNREAD_NOTICE |  |  |
+| SN_MAIL_LIST |  |  |
+| SN_MAIL_BLOCKLIST |  |  |
+| SN_MAIL_WRITE_RESULT |  |  |
+| SN_MAIL_READ |  |  |
+| SN_MAIL_GET_ATTACHMENT_RESULT |  |  |
+| SN_MAIL_LIST_NEW_INBOX |  |  |
+| SN_MAIL_MOVE_RESULT |  |  |
 
 ## Lobby/Matchmaking
 ### Client
