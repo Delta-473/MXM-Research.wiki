@@ -24,11 +24,24 @@ Server:
 ### Client
 | Name | Opcode | Info |
 | ---- | ------ | ---- |
-|  |  |  |
+| Pong |  |  |
+| CQ_USER_LOGIN |  |  |
+| CQ_LOGIN_BY_NP |  |  |
+| CQ_LOGIN_BY_HANDOVER |  |  |
+| CQ_FIRST_HELLO_TO_GAME_SERVER |  |  |
+| CQ_FIRST_HELLO_TO_MAIN_SERVER |  |  |
+| CQ_SET_NICKNAME |  |  |
+| CQ_CHECK_DUP_NICKNAME |  |  |
 ### Server
 | Name | Opcode | Info |
 | ---- | ------ | ---- |
-|  |  |  |
+| SN_FIRST_HELLO |  |  |
+| SA_LOGIN_RESULT |  |  |
+| SA_LOGIN_BY_NP_RESULT |  |  |
+| SA_SERVER_VERSION_INFO |  |  |
+| SN_DO_CONNECT_GAME_SERVER |  |  |
+| SN_DO_CONNECT_CHANNEL_SERVER |  |  |
+| SA_LOGIN_BY_HANDOVER |  |  |
 
 ## Match
 ### Client
@@ -185,14 +198,36 @@ Server:
 ### Client
 | Name | Opcode | Info |
 | ---- | ------ | ---- |
-|  |  |  |
+| CN_AI_SET_TARGET_TEMP |  |  |
+| CN_AI_SET_MOVESTATE_TEMP |  |  |
+| CN_AI_SET_ACTIONSTATE_TEMP |  |  |
+
 ### Server
 | Name | Opcode | Info |
 | ---- | ------ | ---- |
-|  |  |  |
+| SN_AI_SYNC_MOVE_MOTION |  |  |
+| SN_AI_SYNC_BEHAVIOR_MOTION |  |  |
+| SN_AI_SYNC_SPEED_RATIO |  |  |
+| SN_AI_SYNC_ROTATE_RATIO |  |  |
+| SN_AI_SYNC_SCENEROOT |  |  |
+| SN_AI_SYNC_TARPOS |  |  |
+| SN_AI_SYNC_TARGET |  |  |
+| SN_AI_ADD_COM |  |  |
+| SN_AI_SYNC_BODY_YAW |  |  |
+| SN_AI_SYNC_BODY_PITCH |  |  |
+| SN_AI_SYNC_PHY |  |  |
+| SN_AI_SYNC_COOLTIME |  |  |
+| SN_AIMONSTER_SYNC_MOVE |  |  |
+| SN_AIMONSTER_SYNC_TURN |  |  |
+| SN_AI_SET_TARGET |  |  |
+| SN_AI_SET_ACTIONSTATE |  |  |
+| SN_AI_SET_MOVETARGETPOS |  |  |
+| SN_AI_SET_GRAPHMOVETARGETPOS |  |  |
+| SN_AI_CHANGE_MOVE_TYPE |  |  |
 
 ## Legacy
 ### Client
 | Name | Opcode | Info |
 | ---- | ------ | ---- |
+|  |  |  |
 |  |  |  |
